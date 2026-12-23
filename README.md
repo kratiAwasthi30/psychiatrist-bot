@@ -1,73 +1,33 @@
-# Welcome to your bot project
+# AI Mental Health Chatbot
 
-## Project info
+An academic project: a chatbot that offers conversational mental health support and screens for indicators of anxiety and depression. It uses facial expression analysis to complement its responses.
 
-**URL**: https://bot.dev/projects/REPLACE_WITH_PROJECT_ID
+> **Disclaimer:** This is a supportive screening tool, not a clinical diagnosis or a substitute for professional care. If you are in immediate danger, contact local emergency services. In India, you can call Tele-MANAS on 14416.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- Conversational support chatbot
+- Screening for anxiety and depression indicators
+- Facial expression analysis using computer vision
+- Dashboards for users, psychiatrists and admins
 
-**Use bot**
+## Tech stack
 
-Simply visit the [bot Project](https://bot.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Python, Flask, Node.js, JavaScript, TypeScript, Tailwind CSS, SQL
 
-Changes made via bot will be committed automatically to this repo.
+## Project structure
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in bot.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+backend/   Server-side code
+src/       Frontend source
+public/    Static assets
 ```
 
-**Edit a file directly in GitHub**
+## Getting started
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [bot](https://bot.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my bot project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.bot.dev/features/custom-domain#custom-domain)
+```bash
+git clone https://github.com/kratiAwasthi30/psychiatrist-bot.git
+cd psychiatrist-bot
+npm install
+npm run dev
+```
